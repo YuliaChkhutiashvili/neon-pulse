@@ -1,0 +1,31 @@
+{
+  "name": "neon-pulse",
+  "version": "1.0.0",
+  "description": "NEON PULSE — music streaming web application built with HTML5 and SCSS (No JS)",
+  "main": "index.html",
+  "author": "Iulia Chkhutiashvili",
+  "license": "MIT",
+  "keywords": [
+    "neon-pulse",
+    "music-streaming",
+    "scss",
+    "html5-audio",
+    "frontend",
+    "css-scroll-snap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YuliaChkhutiashvili/neon-pulse.git"
+  },
+  "scripts": {
+    "sass:watch": "sass --watch scss/main.scss:css/style.css --style expanded",
+    "sass:build": "sass scss/main.scss:css/style.css --style compressed --no-source-map",
+    "serve": "live-server --port=5500",
+    "dev": "concurrently \"npm run sass:watch\" \"npm run serve\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "live-server": "^1.2.2",
+    "sass": "^1.83.0"
+  }
+}

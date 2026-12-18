@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Events | VibeStream</title>
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Compiled CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Left Sidebar Navigation -->
+    <nav class="sidebar">
+      <div class="sidebar__logo">VIBE<span>STREAM</span></div>
+      <ul class="sidebar__nav">
+        <li><a href="../index.html">Main</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="live.html" class="active">Live</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+      </ul>
+    </nav>
+
+    <!-- Live Events Content -->
+    <main class="content">
+      <header class="page-header">
+        <h1>Live Performances & Venues</h1>
+        <p>Live concert recordings and iconic event venues</p>
+      </header>
+
+      <section class="live-events">
+        <!-- Live Video Iframe -->
+        <div class="live-video">
+          <h2>OutKast — Ms. Jackson (Live & Video)</h2>
+          <iframe width="100%" height="420" 
+            src="../assets/audio/Outkast - Ms. Jackson (Official HD Video).mp4" 
+            title="OutKast Performance" 
+            frameborder="0" 
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <!-- Tour Schedule & Google Maps Iframe -->
+        <div class="event-schedule">
+          <div class="schedule-list">
+            <h3>Featured Live Events</h3>
+            <div class="event-row">
+              <span class="date">27 SEP</span>
+              <span class="city">Atlanta, GA — Centennial Olympic Park</span>
+              <span class="badge">Live</span>
+            </div>
+            <div class="event-row">
+              <span class="date">14 OCT</span>
+              <span class="city">Los Angeles, CA — Hollywood Bowl</span>
+              <span class="badge">Tickets</span>
+            </div>
+            <div class="event-row">
+              <span class="date">05 NOV</span>
+              <span class="city">London, UK — O2 Arena</span>
+              <span class="badge">Sold Out</span>
+            </div>
+          </div>
+
+          <div class="venue-map">
+            <h3>Event Location: Centennial Olympic Park</h3>
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3317.078271671411!2d-84.396285!3d33.760347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f50380736885c1%3A0x6d99a0f12106150a!2sCentennial%20Olympic%20Park!5e0!3m2!1sen!2sge!4v1700000000000" 
+              width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

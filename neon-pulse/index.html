@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON PULSE | Music Stream</title>
+  <!-- Google Fonts: Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Compiled CSS from SCSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Left Sidebar Navigation -->
+    <nav class="sidebar">
+      <div class="sidebar__logo">NEON<span>PULSE</span></div>
+      <ul class="sidebar__nav">
+        <li><a href="index.html" class="active">Main</a></li>
+        <li><a href="pages/gallery.html">Gallery</a></li>
+        <li><a href="pages/live.html">Live</a></li>
+        <li><a href="pages/playlist.html">Playlist</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main Page Content -->
+    <main class="content">
+      <header class="page-header">
+        <h1>Featured Artists & Eras</h1>
+        <p>Scroll down inside the banner (Pure CSS Scroll Snap)</p>
+      </header>
+
+      <!-- Top Dashboard Grid: Slider + Curated Moods -->
+      <div class="main-dashboard">
+        <!-- Left: Vertical Slider Section (8 Slides) -->
+        <section class="vertical-slider">
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/OutKast.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Hip-Hop / Funk • 2000</span>
+              <h2>OutKast — Ms. Jackson</h2>
+              <p>Iconic Atlanta duo André 3000 and Big Boi. Their album Stankonia defined the sound of a generation.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/Goo%20Goo%20Dolls.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Alternative Rock • 1998</span>
+              <h2>Goo Goo Dolls — Iris</h2>
+              <p>Rock ballad written for City of Angels that topped the charts for a record-breaking run.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/Chaka%20KhanandSnoop.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Funk / Soul • Collaboration</span>
+              <h2>Chaka Khan & Snoop Dogg — Boogie's in My Soul</h2>
+              <p>High-energy funk anthem from the ten-time Grammy Award-winning Queen of Funk and Snoop Dogg.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/Flower%20In%20A%20Hurricane%20(feat.%20Tame%20Impala,%20SZA,%20King%20Gizzard%20%26%20The%20Lizard%20Wizard).jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Synth-Pop / Psychedelic</span>
+              <h2>Flower In A Hurricane</h2>
+              <p>Atmospheric electronic and psychedelic blend featuring Tame Impala, SZA & King Gizzard.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/gloria.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Hip-Hop / Soul • 2024</span>
+              <h2>Kendrick Lamar — gloria</h2>
+              <p>Introspective closing masterpiece from GNX blending poetic storytelling with lush production.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/fugela.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Classic Hip-Hop • 1996</span>
+              <h2>Fugees — Fu-Gee-La</h2>
+              <p>Legendary trio Lauryn Hill, Wyclef Jean, and Pras delivering timeless East Coast hip-hop energy.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/good%20life%20zhu.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">Deep House / Electronic</span>
+              <h2>ZHU — Good Life</h2>
+              <p>Hypnotic nocturnal basslines and atmospheric vocals crafted for late-night drives.</p>
+            </div>
+          </div>
+
+          <div class="vertical-slider__slide" style="background-image: url('assets/images/cristmas.jpg');">
+            <div class="vertical-slider__content">
+              <span class="tag">West Coast Hip-Hop • Holiday</span>
+              <h2>Beast Reality — Merry Muthaf#%in' Xmas (feat. Xzibit)</h2>
+              <p>Unfiltered West Coast holiday anthem packed with heavy beats and Xzibit's signature energy.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Curated Moods & Quick Access Panel -->
+        <aside class="mood-panel">
+          <div class="mood-panel__header">
+            <h3>Curated Vibes</h3>
+            <span>8 Tracks Ready</span>
+          </div>
+
+          <a href="pages/playlist.html" class="mood-card mood-card--pink">
+            <span class="mood-card__tag">HIP-HOP & WEST COAST</span>
+            <h4>Golden Era & Modern Bars</h4>
+            <p>OutKast, Kendrick Lamar, Fugees, Xzibit</p>
+          </a>
+
+          <a href="pages/playlist.html" class="mood-card mood-card--indigo">
+            <span class="mood-card__tag">MIDNIGHT ELECTRONIC</span>
+            <h4>Neon Drive & Deep Bass</h4>
+            <p>ZHU, Tame Impala & SZA Mashup</p>
+          </a>
+
+          <a href="pages/live.html" class="mood-card mood-card--peach">
+            <span class="mood-card__tag">STAGE & ACOUSTIC</span>
+            <h4>Iconic Live Sessions</h4>
+            <p>Goo Goo Dolls, Chaka Khan & Tour Map</p>
+          </a>
+        </aside>
+      </div>
+
+      <!-- Bottom Section: Quick Highlights -->
+      <section class="home-highlights">
+        <div class="home-highlights__head">
+          <h2>Explore NEON PULSE</h2>
+          <a href="pages/playlist.html">Open Full Playlist →</a>
+        </div>
+
+        <div class="highlight-grid">
+          <a href="pages/playlist.html" class="highlight-card">
+            <img src="assets/images/gloria.jpg" alt="Kendrick Lamar">
+            <div>
+              <span class="badge">New</span>
+              <h4>Kendrick Lamar — gloria</h4>
+              <p>Listen in Playlist</p>
+            </div>
+          </a>
+
+          <a href="pages/playlist.html" class="highlight-card">
+            <img src="assets/images/good life zhu.jpg" alt="ZHU">
+            <div>
+              <span class="badge">Electronic</span>
+              <h4>ZHU — Good Life</h4>
+              <p>Deep House Selection</p>
+            </div>
+          </a>
+
+          <a href="pages/gallery.html" class="highlight-card">
+            <img src="assets/images/fugela.jpg" alt="Fugees">
+            <div>
+              <span class="badge">Gallery</span>
+              <h4>8 Artist Visuals</h4>
+              <p>View Full Cover Grid</p>
+            </div>
+          </a>
+
+          <a href="pages/live.html" class="highlight-card">
+            <img src="assets/images/Goo Goo Dolls.jpg" alt="Live">
+            <div>
+              <span class="badge">Live</span>
+              <h4>Tour Dates & Video</h4>
+              <p>Watch & Check Venues</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
